@@ -1,6 +1,6 @@
 # ComfyUI Easy Lens
 
-**[Download v0.1.1 public beta](https://github.com/boona13/comfyui-easylens/releases/download/v0.1.1/comfyui-easylens-0.1.1.zip)** · [Four example workflows](example_workflows/) · [Release notes](https://github.com/boona13/comfyui-easylens/releases/tag/v0.1.1)
+**[Comfy Registry](https://registry.comfy.org/publishers/boona13/nodes/easylens)** · [Download v0.1.1 public beta](https://github.com/boona13/comfyui-easylens/releases/download/v0.1.1/comfyui-easylens-0.1.1.zip) · [Four example workflows](example_workflows/) · [Release notes](https://github.com/boona13/comfyui-easylens/releases/tag/v0.1.1)
 
 Build a Snapchat Lens from your ComfyUI workflow and watch the preview in the graph. Start with a line of text. Then try your own image, audio or video.
 
