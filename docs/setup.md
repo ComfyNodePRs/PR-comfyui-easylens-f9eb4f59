@@ -8,16 +8,18 @@ Check that the folder inside `custom_nodes` directly contains `__init__.py`, `no
 
 Use a recent ComfyUI installation with Python 3.10 or newer. The release was checked with ComfyUI 0.38.0 and Python 3.12 on macOS. ComfyUI normally includes PyTorch, NumPy, Pillow, SciPy and PyAV. If the startup log reports missing Python packages, install [requirements.txt](../requirements.txt) in the environment ComfyUI uses.
 
+The commands below use Manager’s folder name, `easylens`. For a manual ZIP install, replace it with `comfyui-easylens`.
+
 **Virtual environment** — Activate ComfyUI’s environment and run this from the ComfyUI directory.
 
 ```sh
-python -m pip install -r custom_nodes/comfyui-easylens/requirements.txt
+python -m pip install -r custom_nodes/easylens/requirements.txt
 ```
 
 **Windows portable** — Run this in PowerShell from the directory containing both `python_embeded` and `ComfyUI`.
 
 ```powershell
-.\python_embeded\python.exe -m pip install -r .\ComfyUI\custom_nodes\comfyui-easylens\requirements.txt
+.\python_embeded\python.exe -m pip install -r .\ComfyUI\custom_nodes\easylens\requirements.txt
 ```
 
 **Desktop** — Use the terminal for the Desktop environment. See [ComfyUI’s installation guide](https://docs.comfy.org/installation/install_custom_node) for the folder layout. If an import mentions `comfy_api.latest`, update ComfyUI before trying again.
