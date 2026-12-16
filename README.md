@@ -25,11 +25,11 @@ easylens auth status --check
 
 ## 2. Install the nodes
 
-1. Download the [v0.1.1 ZIP](https://github.com/boona13/comfyui-easylens/releases/download/v0.1.1/comfyui-easylens-0.1.1.zip).
-2. Extract the ZIP and move the `comfyui-easylens` folder into `ComfyUI/custom_nodes/`. Keep only one copy of the pack.
-3. Restart ComfyUI and refresh the browser. Search for **Build Snapchat Lens** in the node menu.
+**ComfyUI Manager** — Open the custom node manager, search for **Easy Lens for Snapchat** (`easylens` by `@boona13`) and click **Install**. Manager installs the nodes and Python dependencies. You still need to complete the Snapchat setup above.
 
-Your folder should contain `ComfyUI/custom_nodes/comfyui-easylens/__init__.py`. If the node is missing, see [installation help](docs/setup.md).
+**Manual install** — If the pack hasn’t appeared in Manager yet, download the [v0.1.1 ZIP](https://github.com/boona13/comfyui-easylens/releases/download/v0.1.1/comfyui-easylens-0.1.1.zip), extract it and move the `comfyui-easylens` folder into `ComfyUI/custom_nodes/`.
+
+Keep only one copy of the pack. Restart ComfyUI, refresh your browser and search for **Build Snapchat Lens** in the node menu. If the node is missing, see [installation help](docs/setup.md).
 
 ## 3. Make your first Lens
 

@@ -72,7 +72,8 @@ class Radial:
         q=np.round(z*255).astype('uint8')
         rim=np.floor(radius*255).astype('uint8')
         tex=image.crop((l,t,r,b)).resize((640,640),Image.Resampling.LANCZOS)
-        f=io.BytesIO();tex.save(f,format='PNG')
+        f=io.BytesIO()
+        tex.save(f,format='PNG')
         data=dict(texture=ENGINE.store(f.getvalue(),'png'),r=rings,n=segments,z=q.tobytes().hex(),rim=rim.tobytes().hex())
         return data,tensor(mesh_preview(q/255.)),tensor(tex),driver_file(q,rim,f.getvalue())
 
@@ -114,13 +115,15 @@ class Spectrum:
         x=np.arange(1000)*n//1000
         mat=pack[x,::-1].T/15.
         rgb=np.stack([np.interp(mat,[0,.22,.65,1],col) for col in [[12,112,255,255],[15,36,97,245],[21,39,20,186]]],-1)
-        heat=np.repeat(rgb,18,0);heat[::18]=[8,12,17]
+        heat=np.repeat(rgb,18,0)
+        heat[::18]=[8,12,17]
         chunks=np.array_split(y,1000)
         amp=[np.max(np.abs(a)) for a in chunks]
         wave=Image.new('RGB',(1000,362),(12,15,21))
         pen=ImageDraw.Draw(wave)
         for i,a in enumerate(amp):
-            v=int(a*180);pen.line((i,181-v,i,181+v),fill=(255,round(90+130*a),round(32+120*a)))
+            v=int(a*180)
+            pen.line((i,181-v,i,181+v),fill=(255,round(90+130*a),round(32+120*a)))
         return data,tensor(heat.astype('uint8')),tensor(wave)
 
 class HeadFit:

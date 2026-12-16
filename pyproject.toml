@@ -12,4 +12,4 @@ Repository = "https://github.com/boona13/comfyui-easylens"
 
 [tool.comfy]
 DisplayName = "Easy Lens for Snapchat"
-PublisherId = ""  # Required before publishing. Use the registered publisher ID.
+PublisherId = "boona13"

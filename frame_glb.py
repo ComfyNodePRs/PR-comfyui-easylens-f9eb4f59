@@ -10,7 +10,9 @@ def frame_glb(p,uv,tri,png):
     normals=np.cross(v-u,w-u)
     for t in tri.T:np.add.at(n,t,normals)
     n/=np.maximum(np.linalg.norm(n,axis=1,keepdims=True),1e-9)
-    buf=bytearray();views=[];access=[]
+    buf=bytearray()
+    views=[]
+    access=[]
     def chunk(d,typ):
         buf.extend(b'\0'*(-len(buf)%4))
         views.append(dict(buffer=0,byteOffset=len(buf),byteLength=len(d),**({'target':typ} if typ else {})))
@@ -24,7 +26,8 @@ def frame_glb(p,uv,tri,png):
         nodes=[dict(mesh=0,name='Motion Mesh')],meshes=[dict(primitives=[dict(attributes=dict(POSITION=0,NORMAL=1,TEXCOORD_0=2),indices=3,material=0)])],
         materials=[dict(doubleSided=True,pbrMetallicRoughness=dict(baseColorTexture=dict(index=0),metallicFactor=.08,roughnessFactor=.45))],
         textures=[dict(source=0)],images=[dict(bufferView=4,mimeType='image/png')],buffers=[dict(byteLength=len(buf))],bufferViews=views,accessors=access)
-    meta=json.dumps(doc,separators=(',',':')).encode();meta+=b' '*(-len(meta)%4)
+    meta=json.dumps(doc,separators=(',',':')).encode()
+    meta+=b' '*(-len(meta)%4)
     buf.extend(b'\0'*(-len(buf)%4))
     data=struct.pack('<4sIII4s',b'glTF',2,28+len(meta)+len(buf),len(meta),b'JSON')+meta+struct.pack('<I4s',len(buf),b'BIN\0')+buf
     return Types.File3D(BytesIO(data),file_format='glb')
