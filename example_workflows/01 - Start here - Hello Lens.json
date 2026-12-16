@@ -1,0 +1,308 @@
+{
+ "id": "82e87541-0950-4e4d-a71d-f67b871158db",
+ "revision": 0,
+ "last_node_id": 5,
+ "last_link_id": 4,
+ "nodes": [
+  {
+   "id": 1,
+   "type": "EasyLensText",
+   "pos": [
+    0,
+    0
+   ],
+   "size": [
+    324,
+    183
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "lens",
+     "name": "lens",
+     "shape": 7,
+     "type": "EASYLENS",
+     "link": null
+    },
+    {
+     "localized_name": "text",
+     "name": "text",
+     "type": "STRING",
+     "widget": {
+      "name": "text"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "style",
+     "name": "style",
+     "type": "COMBO",
+     "widget": {
+      "name": "style"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "font",
+     "name": "font",
+     "type": "COMBO",
+     "widget": {
+      "name": "font"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "color",
+     "name": "color",
+     "type": "STRING",
+     "widget": {
+      "name": "color"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "show_when",
+     "name": "show_when",
+     "type": "COMBO",
+     "widget": {
+      "name": "show_when"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "lens",
+     "name": "lens",
+     "type": "EASYLENS",
+     "links": [
+      3
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "EasyLensText"
+   },
+   "widgets_values": [
+    "HELLO LENS",
+    "Over the head",
+    "Headline",
+    "#ffe11a",
+    "Always"
+   ],
+   "widgets_values_named": {
+    "text": "HELLO LENS",
+    "style": "Over the head",
+    "font": "Headline",
+    "color": "#ffe11a",
+    "show_when": "Always"
+   },
+   "color": "#136b73",
+   "bgcolor": "#162737"
+  },
+  {
+   "id": 4,
+   "type": "EasyLensBuild",
+   "pos": [
+    417,
+    0
+   ],
+   "size": [
+    390,
+    302
+   ],
+   "flags": {},
+   "order": 1,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "lens",
+     "name": "lens",
+     "type": "EASYLENS",
+     "link": 3
+    },
+    {
+     "localized_name": "name",
+     "name": "name",
+     "type": "STRING",
+     "widget": {
+      "name": "name"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "preview_person",
+     "name": "preview_person",
+     "type": "COMBO",
+     "widget": {
+      "name": "preview_person"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "preview",
+     "name": "preview",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "preview"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "max_variations",
+     "name": "max_variations",
+     "type": "INT",
+     "widget": {
+      "name": "max_variations"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "preview_frames",
+     "name": "preview_frames",
+     "type": "IMAGE",
+     "links": null
+    },
+    {
+     "localized_name": "preview_video",
+     "name": "preview_video",
+     "type": "VIDEO",
+     "links": null
+    },
+    {
+     "localized_name": "built_lens",
+     "name": "built_lens",
+     "type": "EASYLENS_BUILT",
+     "links": [
+      4
+     ]
+    },
+    {
+     "localized_name": "info",
+     "name": "info",
+     "type": "STRING",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "EasyLensBuild"
+   },
+   "widgets_values": [
+    "Hello Lens",
+    "man-black-cap-garden",
+    true,
+    1,
+    "ready when you are",
+    null
+   ],
+   "widgets_values_named": {
+    "name": "Hello Lens",
+    "preview_person": "man-black-cap-garden",
+    "preview": true,
+    "max_variations": 1,
+    "status": "ready when you are",
+    "Open in Easy Lens": null
+   },
+   "color": "#136b73",
+   "bgcolor": "#162737"
+  },
+  {
+   "id": 5,
+   "type": "EasyLensSend",
+   "pos": [
+    897,
+    0
+   ],
+   "size": [
+    320,
+    135
+   ],
+   "flags": {},
+   "order": 2,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "built_lens",
+     "name": "built_lens",
+     "type": "EASYLENS_BUILT",
+     "link": 4
+    },
+    {
+     "localized_name": "variation",
+     "name": "variation",
+     "type": "INT",
+     "widget": {
+      "name": "variation"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "send",
+     "name": "send",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "send"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "status",
+     "name": "status",
+     "type": "STRING",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "EasyLensSend"
+   },
+   "widgets_values": [
+    1,
+    false,
+    "ready when you are"
+   ],
+   "widgets_values_named": {
+    "variation": 1,
+    "send": false,
+    "status": "ready when you are"
+   },
+   "color": "#136b73",
+   "bgcolor": "#162737"
+  }
+ ],
+ "links": [
+  [
+   3,
+   1,
+   0,
+   4,
+   0,
+   "EASYLENS"
+  ],
+  [
+   4,
+   4,
+   2,
+   5,
+   0,
+   "EASYLENS_BUILT"
+  ]
+ ],
+ "groups": [],
+ "config": {},
+ "extra": {
+  "ds": {
+   "scale": 0.86,
+   "offset": [
+    180,
+    199
+   ]
+  }
+ },
+ "version": 0.4
+}

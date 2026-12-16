@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.env*
+easylens_config.json
+*.log
+*.pem
+*.key
+*.zip
+*.mp4
+*.mov
+.cache/
+.pytest_cache/
+user/
+output/
+temp/
