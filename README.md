@@ -1,5 +1,7 @@
 # ComfyUI Easy Lens
 
+**[Download v0.1.1 public beta](https://github.com/boona13/comfyui-easylens/releases/download/v0.1.1/comfyui-easylens-0.1.1.zip)** · [Four example workflows](example_workflows/) · [Release notes](https://github.com/boona13/comfyui-easylens/releases/tag/v0.1.1)
+
 Build a Snapchat Lens from your ComfyUI workflow and watch the preview in the graph. Start with a line of text. Then try your own image, audio or video.
 
 **Your first Lens needs no model downloads, API key or Lens Studio project.** You’ll need ComfyUI, Node.js and a Snapchat account. This independent project uses [Snap’s Easy Lens CLI](https://docs.lensstudio.com/build-with-ai/easy-lens/getting-started).
@@ -23,8 +25,8 @@ easylens auth status --check
 
 ## 2. Install the nodes
 
-1. Download the node pack ZIP. On GitHub, use **Code → Download ZIP**.
-2. Extract it. Rename the folder containing `__init__.py` to `comfyui-easylens` and put it inside `ComfyUI/custom_nodes/`. Keep only one copy of the pack.
+1. Download the [v0.1.1 ZIP](https://github.com/boona13/comfyui-easylens/releases/download/v0.1.1/comfyui-easylens-0.1.1.zip).
+2. Extract the ZIP and move the `comfyui-easylens` folder into `ComfyUI/custom_nodes/`. Keep only one copy of the pack.
 3. Restart ComfyUI and refresh the browser. Search for **Build Snapchat Lens** in the node menu.
 
 Your folder should contain `ComfyUI/custom_nodes/comfyui-easylens/__init__.py`. If the node is missing, see [installation help](docs/setup.md).
